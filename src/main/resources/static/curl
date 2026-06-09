@@ -1,0 +1,9 @@
+## this is for making keycloack server up and running
+##before one starts the application, go to the bin folder
+# of keycloak and run the below command to start the server
+
+kc.bat start-dev
+
+## this for getting access token using client credentials grant type
+
+curl -X POST http://localhost:8080/realms/my-app-realm/protocol/openid-connect/token -H "Content-Type: application/x-www-form-urlencoded" -d "grant_type=client_credentials&client_id=my-spring-app&client_secret=XEjt7rfs3bxAMAQvJncWahBO9GSwPE6m"
